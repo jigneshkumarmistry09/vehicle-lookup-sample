@@ -1,0 +1,31 @@
+{
+  "generated_at": "2025-09-09T00:00:00Z",
+  "source": "sample_only",
+  "items": [
+    {
+      "id": "EU-REC-0001",
+      "make": "RENAULT",
+      "models": [
+        "CLIO",
+        "MEGANE"
+      ],
+      "type_approval_range": "e2*2001/116*0327*01 - e2*2001/116*0327*99",
+      "vin_range": "VF1*00000000000000 - VF1*ZZZZZZZZZZZZZZ",
+      "description": "Steering column may detach under severe load.",
+      "risk_level": "Serious",
+      "start_date": "2023-01-10"
+    },
+    {
+      "id": "EU-REC-0002",
+      "make": "VOLKSWAGEN",
+      "models": [
+        "GOLF"
+      ],
+      "type_approval_range": "e1*2001/116*0123*10 - e1*2001/116*0123*90",
+      "vin_range": "WVWZZZ1JZ*0000000 - WVWZZZ1JZ*9999999",
+      "description": "Airbag inflator may rupture.",
+      "risk_level": "High",
+      "start_date": "2021-06-05"
+    }
+  ]
+}
